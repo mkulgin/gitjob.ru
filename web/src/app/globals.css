@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-onest), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono-cyr), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", system-ui, sans-serif;
+}
+
+:root {
+  --bg: #f7f4ee;
+  --surface: #ffffff;
+  --surface-soft: #fbf9f5;
+  --fg: #1c1917;
+  --muted: #57534e;
+  --border: #e7e1d6;
+  --accent: #c2410c;
+  --accent-hover: #9a3412;
+  --accent-soft: #fff7ed;
+  --sage: #15803d;
+}
+
+html {
+  font-size: 16px;
+}
+
+@media (min-width: 640px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-onest), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.58;
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.feed-row-base,
+.feed-row-alt {
+  background-color: #ffffff;
+  border: 1px solid #e7e1d6;
+  box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
+}
+
+.feed-row-base:hover,
+.feed-row-alt:hover {
+  background-color: #ffffff;
+  border-color: #c8bba6;
+  box-shadow: 0 6px 18px rgba(28, 25, 23, 0.06);
+}
+
+.title-highlight,
+.title-highlight-salary {
+  background-color: transparent;
+  color: #1c1917;
+  border-radius: 0;
+}
+
+mark.search-mark {
+  background-color: #ffedd5;
+  color: #1c1917;
+  border-radius: 4px;
+  padding: 0 3px;
+  box-shadow: inset 0 -1px 0 rgba(194, 65, 12, 0.35);
+}
+
+html.dark {
+  background: #141210;
+  filter: invert(0.92) hue-rotate(180deg);
+}
+
+html.dark .title-highlight,
+html.dark .title-highlight-salary {
+  filter: none;
+  background-color: transparent;
+  color: #1c1917;
+}
+
+html.dark mark.search-mark {
+  filter: invert(1) hue-rotate(180deg);
+  background-color: rgba(234, 88, 12, 0.32);
+  color: #fafafa;
+}
+
+.font-mono {
+  font-family: var(--font-mono-cyr), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Prevent double invert for search-mark inside already-inverted dark title badges */
+html.dark .title-highlight mark.search-mark,
+html.dark .title-highlight-salary mark.search-mark {
+  filter: none !important;
+  background-color: rgba(56, 189, 248, 0.35);
+  color: #ffffff;
+}
+
+/* Keep the dark hero lucky poster rich and crisp in dark mode */
+html.dark .lucky-poster {
+  filter: invert(1) hue-rotate(180deg);
+}

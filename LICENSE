@@ -1,0 +1,56 @@
+Source-Available License (All Rights Reserved - No Clones / No Commercial Use)
+Copyright (c) 2026 Maxim Kulgin (gitjob.ru). All rights reserved.
+
+================================================================================
+РУССКАЯ ВЕРСИЯ (имеет приоритетную силу)
+================================================================================
+
+Исходный код проекта gitjob.ru опубликован открыто для прозрачности, аудита
+безопасности и соблюдения законодательства РФ (152-ФЗ, 149-ФЗ, ГК РФ), а также
+для приёма улучшений (Pull Request) от IT-сообщества.
+
+1. ЧТО РАЗРЕШЕНО:
+   - Просматривать, читать и изучать исходный код репозитория.
+   - Проводить независимый аудит алгоритмов, приватности и безопасности.
+   - Делать форк репозитория исключительно для подготовки и отправки Pull Request
+     в основной проект https://github.com/mkulgin/gitjob.ru.
+   - Запускать код локально на собственном компьютере исключительно в личных
+     ознакомительных целях (без публикации в сети Интернет).
+
+2. ЧТО СТРОГО ЗАПРЕЩЕНО без предварительного письменного согласия автора:
+   - Запускать публичные или закрытые копии (клоны, зеркала, производные сервисы)
+     сайта, API или Telegram-бота на сторонних доменах, серверах или в мессенджерах.
+   - Использовать код целиком или частично в коммерческих продуктах, SaaS-сервисах,
+     агрегаторах вакансий или проектах с монетизацией/рекламой.
+   - Распространять, перепродавать, сублицензировать или публиковать модифицированные
+     версии проекта под другим названием.
+
+3. ОТСУТСТВИЕ ГАРАНТИЙ:
+   Код предоставляется «как есть» (AS IS), без каких-либо явных или подразумеваемых
+   гарантий.
+
+По вопросам лицензирования и сотрудничества: abuse@gitjob.ru / https://t.me/maximkulgin
+
+================================================================================
+ENGLISH VERSION
+================================================================================
+
+The source code of gitjob.ru is published publicly for transparency, security
+and privacy auditing, and community Pull Requests.
+
+1. PERMITTED USE:
+   - Viewing, reading, and auditing the source code.
+   - Forking solely for the purpose of submitting Pull Requests back to
+     https://github.com/mkulgin/gitjob.ru.
+   - Running locally for personal evaluation only (no public deployment).
+
+2. STRICTLY PROHIBITED without prior written permission from the author:
+   - Deploying public or private clones, mirrors, or competing/derivative instances
+     of the website, API, or Telegram bot.
+   - Any commercial use, monetization, resale, or redistribution of the code or
+     derivative works.
+
+3. NO WARRANTY:
+   This software is provided "AS IS", without warranty of any kind.
+
+Contact: abuse@gitjob.ru / https://t.me/maximkulgin
